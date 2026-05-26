@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Env files
+.env
+
+# Generated artifacts
+ml_service/rf_model.pkl
+ml_service/vectorstore/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
